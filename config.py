@@ -1,1 +1,1 @@
-TOKEN = '8766523792:AAGJylMC7jvgyYKBcg_CtwQlKMeUO5YAwtA'
+TOKEN = '' # здесь должен быть токен
